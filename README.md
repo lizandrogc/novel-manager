@@ -27,7 +27,7 @@ The project focuses on applying fundamental data structures and algorithms while
 - [x] **Next Reads** — Queue
 - [x] **Favorites** — Static List
 - [x] **Undo History** — Stack
-- [ ] **File Persistence** — Text File
+- [x] **File Persistence** — Text File
 - [ ] **CLI Integration** — Terminal Interface
 - [ ] **Final Review** — Testing and Documentation
 
@@ -77,4 +77,12 @@ gcc -std=c11 -Wall -Wextra -Iinclude tests/test_stack_undo.c src/stack_undo.c -o
 ./tests/stack_undo.exe
 ```
 
-All five modules have been tested using assertions to verify their operations, input validation, edge cases, and data structure integrity.
+### File Persistence
+
+```bash
+gcc -std=c11 -Wall -Wextra -Iinclude tests/test_storage.c src/storage.c src/current_reads.c src/completed_reads.c src/next_reads.c src/favorites_reads.c -o tests/storage.exe
+
+./tests/storage.exe
+```
+
+All six modules have been tested using assertions to verify their operations, input validation, edge cases, and data structure integrity, including file serialization and deserialization.
